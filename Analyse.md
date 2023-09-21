@@ -1,1 +1,1 @@
-.
+Voor deze opdracht moeten we een squadpage maken waar alle visitekaartjes uit onze Squad op te vinden zijn. Door op internet overzicht pagina's te bekijken, krijgen we inspiratie voor onze eigen page. Voor het schrijven van onze code gebruiken we 'Visual Studio Code'.
