@@ -22,14 +22,13 @@ Net als in de vorige ontwerpfase maakte ik schetsen om mijn nieuwe idee visueel 
 
 </details>
 
-<details><summary>Schetsen</summary>
+<details><summary>Nieuwe schetsen</summary>
 
 <img width="978" alt="Schermafbeelding 2023-10-16 om 18 03 01" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/29e61f17-dbde-42a7-b026-c5fd2e7017bc">
 
 <img width="334" alt="Schermafbeelding 2023-10-16 om 18 03 42" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/e338e7cd-c082-40a6-ad90-3a39c24f4e30">
 <img width="451" alt="Schermafbeelding 2023-10-16 om 18 04 08" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/936f8543-4901-4f7b-b484-34a28dd7e315">
 <img width="813" alt="Schermafbeelding 2023-10-16 om 18 06 12" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/517bd65e-05e4-4c17-a5f7-6dca0c9a71b8">
-
 
 </details>
 
