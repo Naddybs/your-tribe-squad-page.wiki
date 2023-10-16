@@ -21,7 +21,7 @@ Net als in de vorige ontwerpfase maakte ik schetsen om mijn nieuwe idee visueel 
 <img width="268" alt="Schermafbeelding 2023-10-16 om 17 36 50" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/b2eda93a-6f17-4f36-8de3-fae7fb02434b">
 
 </details>
-### Responsive design 📲
+###  Responsive design 📲
 Tijdens deze fase heb ik ook geleerd wat responsiveness inhoudt en hoe je een website responsive kan maken. Ik heb zelf alleen geen tijd gehad om mijn website nog responsive te maken maar ik had wel de schetsen ervan uitgewerkt.
 
 Een responsive website past zich automatisch aan de grootte van het scherm. De inhoud en de lay-out van de website past zich dus aan om goed zichtbaar te zijn op elk scherm zonder dat de gebruiker hoeft in te zoomen of horizontaal hoeft te scrollen.
