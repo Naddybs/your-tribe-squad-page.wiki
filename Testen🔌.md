@@ -15,7 +15,7 @@ issues gefixt:
 ### Eindresultaat!!
 https://naddybs.github.io/your-tribe-squad-page/
 
-
+<img width="1431" alt="Schermafbeelding 2023-10-16 om 19 35 18" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/2115fee7-110d-4ae4-b00e-28f68e50eeb7">
 
 
 
