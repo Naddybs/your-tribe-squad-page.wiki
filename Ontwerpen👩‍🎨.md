@@ -21,9 +21,21 @@ Net als in de vorige ontwerpfase maakte ik schetsen om mijn nieuwe idee visueel 
 <img width="268" alt="Schermafbeelding 2023-10-16 om 17 36 50" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/b2eda93a-6f17-4f36-8de3-fae7fb02434b">
 
 </details>
+### Responsive design 📲
+Tijdens deze fase heb ik ook geleerd wat responsiveness inhoudt en hoe je een website responsive kan maken. Ik heb zelf alleen geen tijd gehad om mijn website nog responsive te maken maar ik had wel de schetsen ervan uitgewerkt.
+
+Een responsive website past zich automatisch aan de grootte van het scherm. De inhoud en de lay-out van de website past zich dus aan om goed zichtbaar te zijn op elk scherm zonder dat de gebruiker hoeft in te zoomen of horizontaal hoeft te scrollen.
+
+Responsiveness is belangrijk omdat mensen allerlei apparaten gebruiken. dus als je website er alleen goed uitziet op een soort apparaat, kunne mensen op andere apparaten problemen hebben. Dit kan je mogelijk maken doormiddel van media queries.
+
+media queries zijn instructies voor een website om zich  op een bepaald punt(breakpoint) aan te passen aan verschillende (groottes)schermen. Het geeft aan hoe anders de website eruit hoort te zien op verschillende apparaten zodat alles er goed uit ziet en werkt ongeacht de grootte van het scherm.
+<img width="583" alt="Schermafbeelding 2023-10-16 om 18 41 54" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/21a5587a-b529-4ccd-9584-01443bf8897e">
+
+<img width="334" alt="Schermafbeelding 2023-10-16 om 18 03 42" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/254946d0-1b9c-4cdd-a18a-edfcbd9112fc">
+
 
 <details><summary>Nieuwe schetsen</summary>
-Tijdens deze fase heb ik ook geleerd wat responsiveness inhoudt en hoe je een website responsive kan maken. Ik heb zelf alleen geen tijd gehad om mijn website nog responsive te maken maar ik had wel de schetsen ervan uitgewerkt.
+
 <img width="978" alt="Schermafbeelding 2023-10-16 om 18 03 01" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/29e61f17-dbde-42a7-b026-c5fd2e7017bc">
 
 <img width="334" alt="Schermafbeelding 2023-10-16 om 18 03 42" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/e338e7cd-c082-40a6-ad90-3a39c24f4e30">
