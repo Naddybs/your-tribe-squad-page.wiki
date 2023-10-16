@@ -6,8 +6,16 @@ Tijdens het bouwen van de squadpage had ik veeluitdagingen en problemen. Soms we
 <details><summary>HTML validator</summary>
 <img width="1425" alt="Schermafbeelding 2023-10-16 om 19 20 46" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/2fce1bef-e831-4387-babd-9b07132fe44f">
 
+issues gefixt:
+
+<img width="733" alt="Schermafbeelding 2023-10-16 om 19 32 34" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/30bccd27-c916-4e26-9fee-b7a3fb757774">
+
 </details>
+
 ### Eindresultaat!!
+https://naddybs.github.io/your-tribe-squad-page/
+
+
 
 
 
