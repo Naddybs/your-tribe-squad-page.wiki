@@ -23,7 +23,7 @@ Net als in de vorige ontwerpfase maakte ik schetsen om mijn nieuwe idee visueel 
 </details>
 
 <details><summary>Nieuwe schetsen</summary>
-
+Tijdens deze fase heb ik ook geleerd wat responsiveness inhoudt en hoe je een website responsive kan maken. Ik heb zelf alleen geen tijd gehad om mijn website nog responsive te maken maar ik had wel de schetsen ervan uitgewerkt.
 <img width="978" alt="Schermafbeelding 2023-10-16 om 18 03 01" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/29e61f17-dbde-42a7-b026-c5fd2e7017bc">
 
 <img width="334" alt="Schermafbeelding 2023-10-16 om 18 03 42" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/e338e7cd-c082-40a6-ad90-3a39c24f4e30">
@@ -31,22 +31,3 @@ Net als in de vorige ontwerpfase maakte ik schetsen om mijn nieuwe idee visueel 
 <img width="813" alt="Schermafbeelding 2023-10-16 om 18 06 12" src="https://github.com/Naddybs/your-tribe-squad-page/assets/144009698/517bd65e-05e4-4c17-a5f7-6dca0c9a71b8">
 
 </details>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-De rest komt in de body. We willen al de containers te maken met de fotos gebruiken we flexbox. 
-Elke container is een div en daarin komt een img-container. 
-Niet alle fotos passen op de page dus we willen dat de gebruiker kan scrollen.
-->Overflow:scroll/auto
-![IMG_9180](https://github.com/Naddybs/your-tribe-squad-page/assets/144009669/b05c7b1a-7f82-41d3-8580-1228ecebf774)
